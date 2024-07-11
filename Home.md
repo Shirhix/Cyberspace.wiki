@@ -26,5 +26,8 @@ Danach sollte eine Meldung kommen `Server is up on port 3000`,
 Diesmal wird kein Link gepostet, der Code wird trotzdem auf dem Localhost mit Port 3000 ausgeführt. 
 http://localhost:3000/
 
-Um ein Build zu machen, schreibst du im Terminal `npm run build`. Unter public für das Clientpaket, und unter projectCS für das Serverpaket.
-Es packt alle nötigen Daten in den Ordner /Public/dist/ respektive nur /dist/
+Um ein Build zu machen, schreibst du im Terminal `npm run build`. Unter public für das Clientpaket,
+Es packt alle nötigen Daten in den Ordner /Public/dist/ 
+
+Hinweise:
+- es sind einige Daten in dieser Version ungenutzt. Alles hängt davon ab im Code, siehe Imports. Es befinden sich Objekte wie die Rondelmaschine, den Cyberspace und Andere in dem Projekt. Zum Schutz von Medi-lab würden wir uns freuen, das diese nicht weitergegeben werden.
