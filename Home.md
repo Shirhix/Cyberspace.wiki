@@ -32,4 +32,4 @@ Es packt alle nötigen Daten in den Ordner /Public/dist/
 Hinweise:
 - es sind einige Daten in dieser Version ungenutzt. Alles hängt davon ab im Code, siehe Imports. Es befinden sich Objekte wie die Rondelmaschine, den Cyberspace und Andere in dem Projekt. Grund dafür ist, alle Arbeiten die ich bei Medi-lab gemacht habe sind in diesem Projekt. 
 
-Bei Fragen einfach Melden, Gruss Simon.
+Bei Fragen einfach melden, Gruss Simon.
